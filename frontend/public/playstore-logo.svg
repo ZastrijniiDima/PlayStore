@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="PlayStore">
+  <defs>
+    <linearGradient id="store" x1="178" y1="19" x2="408" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00c8ff"/>
+      <stop offset="0.5" stop-color="#2465ff"/>
+      <stop offset="1" stop-color="#f04cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <text x="8" y="66" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="900" font-style="italic" fill="#ffffff" filter="url(#shadow)">Play</text>
+  <text x="159" y="66" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="900" font-style="italic" fill="url(#store)" filter="url(#shadow)">Store</text>
+</svg>

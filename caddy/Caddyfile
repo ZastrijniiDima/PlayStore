@@ -1,0 +1,32 @@
+{
+  email {$ACME_EMAIL}
+}
+
+(gamevault_site) {
+  encode gzip zstd
+
+  @api path /api/*
+  handle @api {
+    uri strip_prefix /api
+    reverse_proxy backend:3000
+  }
+
+  @uploads path /uploads/*
+  handle @uploads {
+    reverse_proxy backend:3000
+  }
+
+  handle {
+    root * /srv
+    try_files {path} /index.html
+    file_server
+  }
+}
+
+:80, localhost:80, 127.0.0.1:80 {
+  import gamevault_site
+}
+
+{$DOMAIN}, www.{$DOMAIN} {
+  import gamevault_site
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 720" role="img" aria-label="PlayStore banner">
+  <defs>
+    <radialGradient id="cyan" cx="42%" cy="45%" r="34%">
+      <stop offset="0" stop-color="#00c8ff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#00c8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pink" cx="61%" cy="52%" r="30%">
+      <stop offset="0" stop-color="#f044ff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#f044ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="play" x1="760" y1="120" x2="1115" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12ceff"/>
+      <stop offset=".55" stop-color="#1769ff"/>
+      <stop offset="1" stop-color="#fa48ff"/>
+    </linearGradient>
+    <linearGradient id="word" x1="870" y1="440" x2="1350" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".42" stop-color="#02bfff"/>
+      <stop offset=".72" stop-color="#2458ff"/>
+      <stop offset="1" stop-color="#ef55ff"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1920" height="720" fill="#050913"/>
+  <rect width="1920" height="720" fill="url(#cyan)"/>
+  <rect width="1920" height="720" fill="url(#pink)"/>
+  <path d="M0 620c280-120 510-110 820-78 350 36 725 68 1100-74v252H0z" fill="#091424" opacity=".72"/>
+  <path d="M725 135c0-42 46-68 82-45l360 225c34 21 34 71 0 92L807 632c-36 23-82-3-82-45V135z" fill="url(#play)" filter="url(#soft)"/>
+  <path d="M780 318c27-45 87-59 132-31l26 17h100l26-17c45-28 105-14 132 31l30 51c31 52-7 118-68 118h-25c-29 0-56-15-70-40l-13-23H929l-13 23c-14 25-41 40-70 40h-25c-61 0-99-66-68-118l27-51z" fill="#080c16" opacity=".9"/>
+  <path d="M842 379h81M882.5 338.5v81" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="1056" cy="352" r="20" fill="#23df48"/>
+  <circle cx="1010" cy="398" r="20" fill="#08a6ff"/>
+  <circle cx="1102" cy="398" r="20" fill="#ff3d55"/>
+  <circle cx="1056" cy="444" r="20" fill="#ffd32a"/>
+  <text x="540" y="610" font-family="Inter, Arial, sans-serif" font-size="124" font-weight="900" font-style="italic" fill="#fff">Play</text>
+  <text x="825" y="610" font-family="Inter, Arial, sans-serif" font-size="124" font-weight="900" font-style="italic" fill="url(#word)">Store</text>
+</svg>
